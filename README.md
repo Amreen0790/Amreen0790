@@ -4,7 +4,7 @@
 
 University of Louisiana at Lafayette · Graduate Teaching Assistant
 
-My career spans more than a decade, beginning in 2016 with retail and supply chain management and continuing into AI data annotation, engineering education, and robotics research. I combine industry leadership, data-driven decision-making, automation, and human-centered engineering.
+My career spans more than a decade, beginning in 2016 with retail and supply chain management and continuing into engineering education and robotics research. I combine industry leadership, data-driven decision-making, automation, and human-centered engineering.
 
 [Academic portfolio](https://amreen0790.github.io/index.html)
 
@@ -19,17 +19,13 @@ My career spans more than a decade, beginning in 2016 with retail and supply cha
 
 | Organization | Position | Period |
 | --- | --- | --- |
-| Invisible Technologies | Image Annotator | Jan 2025 – present |
-| foodpanda / Delivery Hero Bangladesh | Lead (Senior Manager), Supply Chain & Operations | From May 2023 |
+| foodpanda / Delivery Hero Bangladesh | Lead (Senior Manager), Supply Chain & Operations | May 2023 – Jul 2026 |
 | foodpanda / Delivery Hero Bangladesh | Senior Manager, Planning | Mar 2022 – Apr 2023 |
 | Daraz Bangladesh | Head of Retail, Commercial | Apr 2021 – Feb 2022 |
 | ACI Logistics (Shwapno) | Manager, Assortment Planning | Sep 2019 – Mar 2021 |
 | ACI Logistics (Shwapno) | Category Manager, Company Goods | Jan 2018 – Aug 2019 |
 | ACI Logistics (Shwapno) | Assistant Manager, Company Goods | Nov 2016 – Dec 2017 |
 | ACI Logistics (Shwapno) | Management Trainee, Company Goods | May 2016 – Oct 2016 |
-
-### AI data annotation — Invisible Technologies
-Image labeling, annotation quality review, error correction, consistency checks, and evaluation of visual training data according to project guidelines.
 
 ### Supply chain leadership — foodpanda / Delivery Hero Bangladesh
 - Led demand planning, inventory optimization, monthly S&OP, and warehouse operations for Pandamart.
