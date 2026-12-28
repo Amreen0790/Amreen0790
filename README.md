@@ -4,22 +4,22 @@
 
 University of Louisiana at Lafayette · Graduate Teaching Assistant
 
-My career spans more than a decade, beginning in 2016 with retail and supply chain management and continuing into engineering education and robotics research. I combine industry leadership, data-driven decision-making, automation, and human-centered engineering.
+I study how autonomous robots can explain their actions to the people working around them, using construction sites simulated in VR. Before graduate school I spent more than nine years in retail and supply chain.
 
-[Academic portfolio](https://amreen0790.github.io/index.html)
+[Academic portfolio](https://amreen0790.github.io/)
 
 ## Research and academic experience
 
 **University of Louisiana at Lafayette — Mechanical Engineering PhD student and Graduate Teaching Assistant**
 - Researching explainable autonomous robot behavior, human–robot interaction, trust, and construction safety in immersive virtual environments.
 - Developing a Unity-based simulation of a Unitree Go2 quadruped inspection robot with navigation and contextual verbal explanations.
-- Supporting engineering technology laboratory instruction.
+- Supporting engineering technology laboratory instruction (Aug 2025 – present).
 
 ## Professional experience
 
 | Organization | Position | Period |
 | --- | --- | --- |
-| foodpanda / Delivery Hero Bangladesh | Lead (Senior Manager), Supply Chain & Operations | May 2023 – Jul 2026 |
+| foodpanda / Delivery Hero Bangladesh | Lead (Senior Manager), Supply Chain & Operations | May 2023 – Jul 2025 |
 | foodpanda / Delivery Hero Bangladesh | Senior Manager, Planning | Mar 2022 – Apr 2023 |
 | Daraz Bangladesh | Head of Retail, Commercial | Apr 2021 – Feb 2022 |
 | ACI Logistics (Shwapno) | Manager, Assortment Planning | Sep 2019 – Mar 2021 |
@@ -54,7 +54,8 @@ Implemented automated demand and replenishment planning in the Delivery Hero env
 Performance figures are résumé-reported outcomes. No proprietary company datasets, software, or confidential project materials are shared here.
 
 ## Education
-- PhD, Mechanical Engineering — University of Louisiana at Lafayette (in progress)
+- PhD, Mechanical Engineering — University of Louisiana at Lafayette (Aug 2026 – expected Aug 2030)
+- MS, System Technology — University of Louisiana at Lafayette (expected May 2027)
 - MBA, Marketing — Institute of Business Administration, University of Dhaka (2017)
 - BSc, Electrical and Electronics Engineering — East West University (2013)
 
